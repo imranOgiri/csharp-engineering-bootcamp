@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\bin\Debug\net11.0\Day-02-Variables.exe
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\bin\Debug\net11.0\Day-02-Variables.deps.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\bin\Debug\net11.0\Day-02-Variables.runtimeconfig.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\bin\Debug\net11.0\Day-02-Variables.runtimeconfig.dev.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\bin\Debug\net11.0\Day-02-Variables.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\bin\Debug\net11.0\Day-02-Variables.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\Day-02-Variables.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\Day-02-Variables.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\Day-02-Variables.AssemblyInfo.cs
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\Day-02-Variables.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\Day-02-Variables.sourcelink.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\Day-02-Variables.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\refint\Day-02-Variables.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\Day-02-Variables.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\Day-02-Variables.genruntimeconfig.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\ref\Day-02-Variables.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-02-Variables\obj\Debug\net11.0\Day-02-V.E85B0893.Up2Date

@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\bin\Debug\net11.0\Day-03-operators-and-Expressions.exe
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\bin\Debug\net11.0\Day-03-operators-and-Expressions.deps.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\bin\Debug\net11.0\Day-03-operators-and-Expressions.runtimeconfig.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\bin\Debug\net11.0\Day-03-operators-and-Expressions.runtimeconfig.dev.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\bin\Debug\net11.0\Day-03-operators-and-Expressions.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\bin\Debug\net11.0\Day-03-operators-and-Expressions.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\Day-03-operators-and-Expressions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\Day-03-operators-and-Expressions.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\Day-03-operators-and-Expressions.AssemblyInfo.cs
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\Day-03-operators-and-Expressions.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\Day-03-operators-and-Expressions.sourcelink.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\Day-03-operators-and-Expressions.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\refint\Day-03-operators-and-Expressions.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\Day-03-operators-and-Expressions.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\Day-03-operators-and-Expressions.genruntimeconfig.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\ref\Day-03-operators-and-Expressions.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-03-operators-and-Expressions\obj\Debug\net11.0\Day-03-o.9EDFBD1A.Up2Date
