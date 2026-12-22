@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\Day-04_Exception-handling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\Day-04_Exception-handling.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\Day-04_Exception-handling.AssemblyInfo.cs
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\Day-04_Exception-handling.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\Day-04_Exception-handling.sourcelink.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\bin\Debug\net11.0\Day-04_Exception-handling.exe
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\bin\Debug\net11.0\Day-04_Exception-handling.deps.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\bin\Debug\net11.0\Day-04_Exception-handling.runtimeconfig.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\bin\Debug\net11.0\Day-04_Exception-handling.runtimeconfig.dev.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\bin\Debug\net11.0\Day-04_Exception-handling.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\bin\Debug\net11.0\Day-04_Exception-handling.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\Day-04_Exception-handling.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\refint\Day-04_Exception-handling.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\Day-04_Exception-handling.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\Day-04_Exception-handling.genruntimeconfig.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\ref\Day-04_Exception-handling.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-04_Exception-handling\obj\Debug\net11.0\Day-04_E.1D0D1889.Up2Date

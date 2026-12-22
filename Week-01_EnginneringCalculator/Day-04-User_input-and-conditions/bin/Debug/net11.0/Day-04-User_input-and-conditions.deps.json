@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Day-04-User_input-and-conditions/1.0.0": {
+        "runtime": {
+          "Day-04-User_input-and-conditions.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Day-04-User_input-and-conditions/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

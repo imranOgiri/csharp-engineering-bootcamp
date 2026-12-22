@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\bin\Debug\net11.0\Day-03_collections-and_list.exe
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\bin\Debug\net11.0\Day-03_collections-and_list.deps.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\bin\Debug\net11.0\Day-03_collections-and_list.runtimeconfig.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\bin\Debug\net11.0\Day-03_collections-and_list.runtimeconfig.dev.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\bin\Debug\net11.0\Day-03_collections-and_list.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\bin\Debug\net11.0\Day-03_collections-and_list.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\Day-03_collections-and_list.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\Day-03_collections-and_list.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\Day-03_collections-and_list.AssemblyInfo.cs
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\Day-03_collections-and_list.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\Day-03_collections-and_list.sourcelink.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\Day-03_collections-and_list.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\refint\Day-03_collections-and_list.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\Day-03_collections-and_list.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\Day-03_collections-and_list.genruntimeconfig.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\ref\Day-03_collections-and_list.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-03_collections-and_list\obj\Debug\net11.0\Day-03_c.FF2449CC.Up2Date

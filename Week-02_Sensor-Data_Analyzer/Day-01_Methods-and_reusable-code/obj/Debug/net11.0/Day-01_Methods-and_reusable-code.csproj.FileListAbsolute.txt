@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\bin\Debug\net11.0\Day-01_Methods-and_reusable-code.exe
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\bin\Debug\net11.0\Day-01_Methods-and_reusable-code.deps.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\bin\Debug\net11.0\Day-01_Methods-and_reusable-code.runtimeconfig.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\bin\Debug\net11.0\Day-01_Methods-and_reusable-code.runtimeconfig.dev.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\bin\Debug\net11.0\Day-01_Methods-and_reusable-code.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\bin\Debug\net11.0\Day-01_Methods-and_reusable-code.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\Day-01_Methods-and_reusable-code.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\Day-01_Methods-and_reusable-code.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\Day-01_Methods-and_reusable-code.AssemblyInfo.cs
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\Day-01_Methods-and_reusable-code.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\Day-01_Methods-and_reusable-code.sourcelink.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\Day-01_Methods-and_reusable-code.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\refint\Day-01_Methods-and_reusable-code.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\Day-01_Methods-and_reusable-code.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\Day-01_Methods-and_reusable-code.genruntimeconfig.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\ref\Day-01_Methods-and_reusable-code.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-02_Sensor-Data_Analyzer\Day-01_Methods-and_reusable-code\obj\Debug\net11.0\Day-01_M.CC074374.Up2Date

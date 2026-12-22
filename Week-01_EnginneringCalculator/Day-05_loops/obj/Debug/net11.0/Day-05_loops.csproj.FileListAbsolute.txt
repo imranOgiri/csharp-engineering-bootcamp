@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\bin\Debug\net11.0\Day-05_loops.exe
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\bin\Debug\net11.0\Day-05_loops.deps.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\bin\Debug\net11.0\Day-05_loops.runtimeconfig.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\bin\Debug\net11.0\Day-05_loops.runtimeconfig.dev.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\bin\Debug\net11.0\Day-05_loops.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\bin\Debug\net11.0\Day-05_loops.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\Day-05_loops.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\Day-05_loops.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\Day-05_loops.AssemblyInfo.cs
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\Day-05_loops.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\Day-05_loops.sourcelink.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\Day-05_loops.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\refint\Day-05_loops.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\Day-05_loops.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\Day-05_loops.genruntimeconfig.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\ref\Day-05_loops.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-05_loops\obj\Debug\net11.0\Day-05_l.6AED85BF.Up2Date

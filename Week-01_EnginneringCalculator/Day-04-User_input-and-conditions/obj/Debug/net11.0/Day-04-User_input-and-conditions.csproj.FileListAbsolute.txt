@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\bin\Debug\net11.0\Day-04-User_input-and-conditions.exe
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\bin\Debug\net11.0\Day-04-User_input-and-conditions.deps.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\bin\Debug\net11.0\Day-04-User_input-and-conditions.runtimeconfig.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\bin\Debug\net11.0\Day-04-User_input-and-conditions.runtimeconfig.dev.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\bin\Debug\net11.0\Day-04-User_input-and-conditions.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\bin\Debug\net11.0\Day-04-User_input-and-conditions.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\Day-04-User_input-and-conditions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\Day-04-User_input-and-conditions.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\Day-04-User_input-and-conditions.AssemblyInfo.cs
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\Day-04-User_input-and-conditions.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\Day-04-User_input-and-conditions.sourcelink.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\Day-04-User_input-and-conditions.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\refint\Day-04-User_input-and-conditions.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\Day-04-User_input-and-conditions.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\Day-04-User_input-and-conditions.genruntimeconfig.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\ref\Day-04-User_input-and-conditions.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-04-User_input-and-conditions\obj\Debug\net11.0\Day-04-U.EAF42B7B.Up2Date

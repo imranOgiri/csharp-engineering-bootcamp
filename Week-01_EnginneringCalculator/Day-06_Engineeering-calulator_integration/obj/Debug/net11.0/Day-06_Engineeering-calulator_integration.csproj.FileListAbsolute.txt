@@ -1,0 +1,17 @@
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\bin\Debug\net11.0\Day-06_Engineeering-calulator_integration.exe
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\bin\Debug\net11.0\Day-06_Engineeering-calulator_integration.deps.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\bin\Debug\net11.0\Day-06_Engineeering-calulator_integration.runtimeconfig.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\bin\Debug\net11.0\Day-06_Engineeering-calulator_integration.runtimeconfig.dev.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\bin\Debug\net11.0\Day-06_Engineeering-calulator_integration.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\bin\Debug\net11.0\Day-06_Engineeering-calulator_integration.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\Day-06_Engineeering-calulator_integration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\Day-06_Engineeering-calulator_integration.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\Day-06_Engineeering-calulator_integration.AssemblyInfo.cs
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\Day-06_Engineeering-calulator_integration.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\Day-06_Engineeering-calulator_integration.sourcelink.json
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\Day-06_Engineeering-calulator_integration.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\refint\Day-06_Engineeering-calulator_integration.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\Day-06_Engineeering-calulator_integration.pdb
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\Day-06_Engineeering-calulator_integration.genruntimeconfig.cache
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\ref\Day-06_Engineeering-calulator_integration.dll
+C:\Users\user\Desktop\csharp-engineering-bootcamp\Week-01_EnginneringCalculator\Day-06_Engineeering-calulator_integration\obj\Debug\net11.0\Day-06_E.CCDB955F.Up2Date
